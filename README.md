@@ -34,3 +34,4 @@ Avinash Maurya
 | [Python Analysis](./Data%20visualization.ipynb) | Data Cleaning & Analysis |
 | [Power BI Dashboard](./MY%20Capstone%20power%20bi.pbix) | Interactive Dashboard |
 | [SQL Scripts](.) | Database Creation & Queries |
+| [Project Presentation (PPT)](./UPI_Transaction_Analysis_Step1_Full_Presentation.pptx) | Complete Project Presentation |
