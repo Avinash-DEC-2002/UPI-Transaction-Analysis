@@ -42,4 +42,15 @@ Avinash Maurya
 | [Data Visualization](./Data%20visulization.ipynb) | Data Visualization Notebook |
 
 | [Power BI Dashboard](./MY%20Capstone%20power%20bi.pbix) | Interactive Dashboard |
+### 📊 Dashboard Preview
+
+#### 1. Executive Dashboard
+![Executive Dashboard](Executive_Dashboard.png)
+
+#### 2. Fraud Analyst Dashboard
+![Fraud Analyst Dashboard](Fraud_Analyst_Dashboard.png)
+
+#### 3. Strategic Insight
+![Strategic Insight](Strategic_Insight.png)
+
 | [Project Presentation (PPT)](./UPI_Transaction_Analysis_Step1_Full_Presentation.pptx) | Complete Project Presentation |
