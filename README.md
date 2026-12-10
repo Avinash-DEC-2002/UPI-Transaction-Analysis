@@ -46,12 +46,12 @@ Avinash Maurya
 ### 📊 Dashboard Preview
 
 #### 1. Executive Dashboard
-![Executive Dashboard](Executive_Dashboard.png)
+![Executive Dashboard](Executive%20Dashboard.png)
 
 #### 2. Fraud Analyst Dashboard
-![Fraud Analyst Dashboard](Fraud_Analyst_Dashboard.png)
+![Fraud Analyst Dashboard](Fraud%20Analyst%20Dashboard.png)
 
 #### 3. Strategic Insight
-![Strategic Insight](Strategic_Insight.png)
+![Strategic Insight](Strategic%20Insight.png)
 
 | [Project Presentation (PPT)](./UPI_Transaction_Analysis_Step1_Full_Presentation.pptx) | Complete Project Presentation |
