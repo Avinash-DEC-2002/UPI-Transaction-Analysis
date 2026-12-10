@@ -25,3 +25,12 @@ This project focuses on analyzing UPI transaction data to identify transaction t
 
 ## Author
 Avinash Maurya
+
+## 📂 Project Files
+
+| File | Description |
+|---|---|
+| [Excel Dataset](./Capstone%20project.xlsx) | UPI Transaction Dataset |
+| [Python Analysis](./Data%20visualization.ipynb) | Data Cleaning & Analysis |
+| [Power BI Dashboard](./MY%20Capstone%20power%20bi.pbix) | Interactive Dashboard |
+| [SQL Scripts](.) | Database Creation & Queries |
