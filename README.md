@@ -31,12 +31,10 @@ Avinash Maurya
 | File | Description |
 |---|---|
 | [Excel Dataset](./Capstone%20project.xlsx) | UPI Transaction Dataset |
-
 | [Primary Keys](./primary_keys.sql) | Database Primary Key Constraints |
 | [Foreign Keys](./foreign_keys.sql) | Database Relationships |
 | [Check Constraints](./check_constraints.sql) | Data Validation Constraints |
 | [ER Diagram](./upi_analysis_ERD.mwb) | MySQL Database ER Diagram |
-
 | [Data Cleaning & EDA](./Step_6_Data_Cleaning_Transformations_and_Enhanced_EDA.ipynb) | Data Cleaning and Exploratory Data Analysis |
 | [Statistical Analysis](./Step_7_Statistical_Analysis_in_Python.ipynb.ipynb) | Statistical Analysis using Python |
 | [Data Visualization](./Data%20visulization.ipynb) | Data Visualization Notebook |
