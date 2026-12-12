@@ -38,7 +38,7 @@ Avinash Maurya
 | [Data Cleaning & EDA](./Step_6_Data_Cleaning_Transformations_and_Enhanced_EDA.ipynb) | Data Cleaning and Exploratory Data Analysis |
 | [Statistical Analysis](./Step_7_Statistical_Analysis_in_Python.ipynb.ipynb) | Statistical Analysis using Python |
 | [Data Visualization](./Data%20visulization.ipynb) | Data Visualization Notebook |
-| .### 📈 [Power BI Dashboard](./MY%20Capstone%20power%20bi.pbix) | Interactive Dashboard |
+|  📈 [Power BI Dashboard](./MY%20Capstone%20power%20bi.pbix) | Interactive Dashboard |
 ### 📊 Dashboard Preview
 
 #### 1. Executive Dashboard
